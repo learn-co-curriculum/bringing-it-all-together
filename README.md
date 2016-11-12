@@ -72,7 +72,7 @@ This method will drop the dogs table from the database.
 
 - **`#update`**
 
-  This spec will create and insert a dog, and after, it will change the name of the dog instance and call update. The expectations are that after this operation, there is no dog left in the database with the old name. If we query the database for a dog with the new name, we should find that dog and the ID of that dog should be the same as the original, signifying this is the same dog, they just changed their name.
+  This spec will create and insert a dog, and afterwards, it will change the name of the dog instance and call update. The expectations are that after this operation, there is no dog left in the database with the old name. If we query the database for a dog with the new name, we should find that dog and the ID of that dog should be the same as the original, signifying this is the same dog, they just changed their name.
 
 - **`#save`**
 
@@ -83,3 +83,5 @@ This method will drop the dogs table from the database.
   In the next test, we create an instance, save it, change its name, and then specify that a call to the save method should trigger an `update`.
 
 <p data-visibility='hidden'>View <a href='https://learn.co/lessons/bringing-it-all-together' title='Basic Dog ORM'>ORMs Lab: Bringing It All Together</a> on Learn.co and start learning to code for free.</p>
+
+<p class='util--hide'>View <a href='https://learn.co/lessons/bringing-it-all-together'>ORMs Lab: Bringing It All Together</a> on Learn.co and start learning to code for free.</p>
