@@ -13,7 +13,7 @@ This lab involves building a basic ORM for a Dog object.  The `Dog` class define
    - `DB = {:conn => SQLite3::Database.new("db/dogs.db")}`
    `DB` is set equal to a hash, which has a single key, `:conn`. The key, `:conn`,  will have a value of a connection to a sqlite3 database in the db directory.
 
-      However, in our spec_helper, which is our testing environment, we're going to redefine the value of that key (not of the constant) to point to an in-memory database. This will allow our tests to run in isolation of our production database. Whenever we want to refer to the applications connection to the database, we will simply rely on `DB[:conn]`.
+      However, in our spec_helper, which is our testing environment, we're going to redefine the value of that key (not of the constant) to point to an in-memory database. This will allow our tests to run in isolation of our production database. Whenever we want to refer to the application's connection to the database, we will simply rely on `DB[:conn]`.
 
 ## Solving The Lab: The Spec Suite
 
@@ -83,3 +83,5 @@ This method will drop the dogs table from the database.
   In the next test, we create an instance, save it, change its name, and then specify that a call to the save method should trigger an `update`.
 
 <p data-visibility='hidden'>View <a href='https://learn.co/lessons/bringing-it-all-together' title='Basic Dog ORM'>ORMs Lab: Bringing It All Together</a> on Learn.co and start learning to code for free.</p>
+
+<p class='util--hide'>View <a href='https://learn.co/lessons/bringing-it-all-together'>ORMs Lab: Bringing It All Together</a> on Learn.co and start learning to code for free.</p>
