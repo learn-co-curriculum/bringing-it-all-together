@@ -83,3 +83,5 @@ This method will drop the dogs table from the database.
   In the next test, we create an instance, save it, change its name, and then specify that a call to the save method should trigger an `update`.
 
 <p data-visibility='hidden'>View <a href='https://learn.co/lessons/bringing-it-all-together' title='Basic Dog ORM'>ORMs Lab: Bringing It All Together</a> on Learn.co and start learning to code for free.</p>
+
+<p class='util--hide'>View <a href='https://learn.co/lessons/bringing-it-all-together'>ORMs Lab: Bringing It All Together</a> on Learn.co and start learning to code for free.</p>
